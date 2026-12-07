@@ -1,0 +1,10 @@
+# Fine riga corretti su ogni sistema operativo.
+# Gli script .sh vengono eseguiti dentro il container (Linux): devono avere fine riga LF
+# anche se il repository viene scaricato su Windows, altrimenti il container non li esegue.
+*.sh   text eol=lf
+*.py   text eol=lf
+Dockerfile text eol=lf
+# Gli script per Windows devono avere fine riga CRLF.
+*.bat  text eol=crlf
+# File binari
+*.png  binary

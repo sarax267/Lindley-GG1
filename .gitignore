@@ -1,0 +1,11 @@
+# file temporanei di Python
+__pycache__/
+*.pyc
+
+# risultati delle esecuzioni locali (quelli dell'elaborato sono in risultati_elaborato/)
+risultati/
+
+# file di sistema
+.DS_Store
+Thumbs.db
+desktop.ini

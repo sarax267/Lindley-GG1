@@ -1,0 +1,10 @@
+risultati/
+risultati_elaborato/
+latex/
+__pycache__/
+.git/
+*.png
+*.csv
+*.txt
+*.md
+!requirements.txt

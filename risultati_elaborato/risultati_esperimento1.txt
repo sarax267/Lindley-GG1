@@ -1,0 +1,8 @@
+M/M/1 con lambda = 0.8, mu = 1.0, rho = 0.8
+N = 1000000 clienti, warm-up n0 = 20000, K = 20 blocchi
+
+Grandezza Simulato (IC 95%)           Teorico   Dentro IC?
+E[W]      4.0460 +- 0.0753            4.0000    si
+P(W=0)    0.1995 +- 0.0022            0.2000    si
+
+Figure salvate: fig_warmup.png, fig_correlazione.png, fig_empirica.png, fig_istogramma.png

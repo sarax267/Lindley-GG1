@@ -1,0 +1,39 @@
+Parte A: E4/E4/1 fatto
+Parte A: E4/H2/1 fatto
+Parte A: H2/E4/1 fatto
+Parte A: H2/H2/1 fatto
+Parte B: D/E4/1  rho_max = 0.944  (Kingman 0.946)  P(W>d) simulata = 0.0097 +- 0.0008
+Parte B: D/M/1  rho_max = 0.778  (Kingman 0.813)  P(W>d) simulata = 0.0099 +- 0.0004
+Parte B: D/H2/1  rho_max = 0.235  (Kingman 0.521)  P(W>d) simulata = 0.0099 +- 0.0002
+Parte B: E4/D/1  rho_max = 0.945  (Kingman 0.946)  P(W>d) simulata = 0.0088 +- 0.0010
+Parte B: E4/E4/1  rho_max = 0.890  (Kingman 0.897)  P(W>d) simulata = 0.0101 +- 0.0008
+Parte B: E4/M/1  rho_max = 0.729  (Kingman 0.777)  P(W>d) simulata = 0.0102 +- 0.0005
+Parte B: E4/H2/1  rho_max = 0.210  (Kingman 0.505)  P(W>d) simulata = 0.0100 +- 0.0002
+Parte B: M/D/1  rho_max = 0.794  (Kingman 0.813)  P(W>d) simulata = 0.0105 +- 0.0007
+Parte B: M/E4/1  rho_max = 0.743  (Kingman 0.777)  P(W>d) simulata = 0.0098 +- 0.0007
+Parte B: M/M/1  rho_max = 0.592  (Kingman 0.685)  P(W>d) simulata = 0.0100 +- 0.0005
+Parte B: M/H2/1  rho_max = 0.145  (Kingman 0.465)  P(W>d) simulata = 0.0100 +- 0.0002
+Parte B: H2/D/1  rho_max = 0.568  (Kingman 0.521)  P(W>d) simulata = 0.0101 +- 0.0004
+Parte B: H2/E4/1  rho_max = 0.529  (Kingman 0.505)  P(W>d) simulata = 0.0102 +- 0.0006
+Parte B: H2/M/1  rho_max = 0.415  (Kingman 0.465)  P(W>d) simulata = 0.0103 +- 0.0004
+Parte B: H2/H2/1  rho_max = 0.096  (Kingman 0.352)  P(W>d) simulata = 0.0099 +- 0.0002
+
+Modello     cA2   cB2  rho_max  task/s  Kingman  diff %     P(W>d) sim (IC 95%)
+D/D/1      0.00  0.00    1.000    1000    1.000     0.0        0.0000 +- 0.0000
+D/E4/1     0.00  0.25    0.944     944    0.946     0.2        0.0097 +- 0.0008
+D/M/1      0.00  1.00    0.778     778    0.813     4.4        0.0099 +- 0.0004
+D/H2/1     0.00  4.00    0.235     235    0.521   121.3        0.0099 +- 0.0002
+E4/D/1     0.25  0.00    0.945     945    0.946     0.1        0.0088 +- 0.0010
+E4/E4/1    0.25  0.25    0.890     890    0.897     0.8        0.0101 +- 0.0008
+E4/M/1     0.25  1.00    0.729     729    0.777     6.6        0.0102 +- 0.0005
+E4/H2/1    0.25  4.00    0.210     210    0.505   140.9        0.0100 +- 0.0002
+M/D/1      1.00  0.00    0.794     794    0.813     2.4        0.0105 +- 0.0007
+M/E4/1     1.00  0.25    0.743     743    0.777     4.6        0.0098 +- 0.0007
+M/M/1      1.00  1.00    0.592     592    0.685    15.6        0.0100 +- 0.0005
+M/H2/1     1.00  4.00    0.145     145    0.465   220.2        0.0100 +- 0.0002
+H2/D/1     4.00  0.00    0.568     568    0.521    -8.4        0.0101 +- 0.0004
+H2/E4/1    4.00  0.25    0.529     529    0.505    -4.5        0.0102 +- 0.0006
+H2/M/1     4.00  1.00    0.415     415    0.465    12.0        0.0103 +- 0.0004
+H2/H2/1    4.00  4.00    0.096      96    0.352   265.3        0.0099 +- 0.0002
+
+Salvati: fig_coda_PWd.png, fig_rho_max.png, tabella_dimensionamento.csv
