@@ -1,7 +1,7 @@
 # Ricorrenza di Lindley: dimensionamento di un server di edge computing (coda G/G/1)
 
 Codice della parte applicativa dell'elaborato *La ricorrenza di Lindley*
-(Università degli Studi di Firenze, corso di laurea magistrale, Telecommunication).
+(Università degli Studi di Firenze, corso di Laurea Magistrale di Ingegneria Informatica, Big Data and Distributed Systems ).
 
 Un server di edge computing riceve task dai dispositivi e li elabora uno alla volta,
 in ordine di arrivo: è una coda **G/G/1**. Il codice risponde alla domanda progettuale
